@@ -71,7 +71,6 @@ This list of extensions is grouped by [maturity](https://github.com/radiantearth
 | [Disasters Charter](https://github.com/Terradue/stac-extensions-disaster)* | disaster | Collection, Item | Proposal | 1.1.0 | 2024-06-05 | Disaster Charter Extension Specification |
 | [Earthquake](https://github.com/stac-extensions/earthquake) | eq | Collection, Item | Proposal | 1.0.0 | 2025-01-20 | Earthquake Extension Specification |
 | [Embeddings](https://github.com/stac-extensions/embeddings) | emb | Collection, Item | Proposal | 1.0.0 | 2026-10-28 | Defines a STAC extension for describing collections of geospatial vector embeddings. |
-| [Example Links](https://github.com/stac-extensions/example-links) | example | Catalog, Collection, Item | Proposal | 0.0.1 | 2023-08-14 | Allows to provide links to examples, e.g. code snippets. |
 | [Forecast](https://github.com/stac-extensions/forecast) | forecast | Collection, Item | Proposal | 0.2.0 | 2025-01-09 | Common fields for (meteorological/weather) forecast data. |
 | [InSAR](https://github.com/stac-extensions/insar) | insar | Collection, Item | Proposal | 1.1.0 | 2026-12-02 | STAC extension for InSAR (Interferometric Synthetic Aperture Radar) |
 | [Instruments](https://github.com/stac-extensions/instruments) | instrument | Catalog, Collection, Item | Proposal | 0.2.0 | 2026-10-10 | Fields about instruments |
@@ -111,6 +110,7 @@ This list of extensions is grouped by [maturity](https://github.com/radiantearth
 | [Vegetation Phenology and Productivity](https://github.com/stac-extensions/vpp) | vpp | Collection, Item | *WIP* | **Unreleased** | N/A | STAC Extension for Vegetation Phenology and Productivity (CLMS) |
 | [Composite](https://github.com/stac-extensions/composite) | composite | Item | Deprecated | **Unreleased** | N/A | Defines how virtual assets can be composed from existing assets in STAC |
 | [Deep Learning Model Extension](https://github.com/crim-ca/dlm-extension)* | dlm | Asset, Collection, Item, Links | Deprecated | 1.0.0 | 2024-04-18 | Deep Learning Model STAC Extension (deprecated, see https://github.com/stac-extensions/mlm instead) |
+| [Example Links](https://github.com/stac-extensions/example-links) | example | Catalog, Collection, Item | Deprecated | 0.0.1 | 2023-08-14 | Allows to provide links to examples, e.g. code snippets. |
 | [Item Assets Definition](https://github.com/stac-extensions/item-assets) | - | Collection | Deprecated | 1.0.0 | 2021-03-08 | Provides a way to specify details about what assets may be found in Items belonging to a Collection. |
 | [ML Model](https://github.com/stac-extensions/ml-model) | ml-model | Collection, Item | Deprecated | 1.0.0 | 2021-12-14 | An Item and Collection extension to describe machine learning (ML) models that operate on Earth observation data. |
 | [Sentinel-3](https://github.com/stac-extensions/sentinel-3) | s3 | Item | Deprecated | 0.2.0 | 2024-06-10 | Sentinel-3 STAC Extension  |
@@ -118,7 +118,7 @@ This list of extensions is grouped by [maturity](https://github.com/radiantearth
 | [Time Series](https://github.com/stac-extensions/timeseries) | ts | Collection, Item | Deprecated | **Unreleased** | N/A | Time Series STAC Extension Specification  |
 | [xarray Assets](https://github.com/stac-extensions/xarray-assets) | xarray | Asset | Deprecated | 1.0.0 | 2021-06-30 | This extension helps users open STAC Assets with xarray. It gives a place for catalog maintainers to specify various required or recommended options. |
 
-* **Last updated:** Dec 03 2026, 22:40 UTC
+* **Last updated:** Dec 04 2026, 11:55 UTC
 * **Count:** 94
 
 ## Adding a new extension
